@@ -3,11 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ilrksy therapy</title>
+    <title>Vibrant Wellness | Treatments and booking</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  </head>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <meta name="theme-color" content="#183f39">
+  <meta name="description" content="A wellness studio concept that brings together a soundscape, a tabbed treatment guide and a booking dialog.">
+  <style>
+    /* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #dbf0c3;outline-offset:3px;box-shadow:0 0 0 4px #183f39}
+    ::selection {background:#183f39;color:#dbf0c3}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    h1,h2{text-wrap:balance} [role=dialog]{max-height:94dvh;overflow-y:auto;overscroll-behavior:contain} @media(max-width:540px){header button,form button{min-height:44px}form{scroll-padding-bottom:20px}}
+  </style>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

@@ -1,10 +1,25 @@
+<div align="center">
+<a name="readme-top"></a>
+
+![Vibrant Wellness](./cover.png)
+
+<img src="./logo.svg" width="60" height="60" alt="">
+
 # Vibrant Wellness
 
 A wellness studio concept that brings together a soundscape, a tabbed treatment guide and a booking dialog.
 
-**Vite · React · TypeScript · Motion**
+[Quick start](#quick-start)  ·  [Walkthrough](#walkthrough)  ·  [Source guide](#source-guide)  ·  [Production build](#production-build)
 
-## Run locally
+[Visit website](https://ilrksy-therapy-landingpage.vercel.app) · [Portfolio](https://ilrksy.com/)
+
+<kbd>Vite</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Motion</kbd>
+
+</div>
+
+---
+
+## Quick start
 
 Use Node.js 22 and npm from the repository root.
 
@@ -13,9 +28,13 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed in the terminal. Try the audio controls and booking dialog. Use sample information when testing the form.
+Open the URL printed in the terminal.
 
-## Where to make changes
+## Walkthrough
+
+Try the audio controls and booking dialog. Use sample information when testing the form.
+
+## Source guide
 
 | File | Responsibility |
 | :--- | :--- |
@@ -24,4 +43,8 @@ Open the local URL printed in the terminal. Try the audio controls and booking d
 | [`src/components/ui/vertical-tabs.tsx`](src/components/ui/vertical-tabs.tsx) | Service navigation |
 | [`src/components/BookingModal.tsx`](src/components/BookingModal.tsx) | Booking form |
 
+## Production build
+
 Run `npm run build` to generate the production files in `dist/`.
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
