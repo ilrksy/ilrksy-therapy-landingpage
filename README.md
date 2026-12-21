@@ -17,6 +17,23 @@ A wellness studio concept that brings together a soundscape, a tabbed treatment 
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![Vibrant Wellness](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Browse the treatment list and select a service.
+2. Try the audio control and open the booking form.
+3. Use sample details to inspect the form, then close it without sending a booking.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
